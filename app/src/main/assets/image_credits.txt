@@ -1,0 +1,25 @@
+Product images downloaded from Wikimedia Commons.
+
+fruit_mango.jpg
+Source: https://commons.wikimedia.org/wiki/File:Kent_mango_fruit.jpg
+
+fruit_banana.jpg
+Source: https://commons.wikimedia.org/wiki/File:Banana_Fruits.jpg
+
+fruit_grapes.jpg
+Source: https://commons.wikimedia.org/wiki/File:Grape_fruit.jpg
+
+fruit_pear.jpg
+Source: https://commons.wikimedia.org/wiki/File:A_Pear_fruits.jpg
+
+fruit_orange_juice.jpg
+Source: https://commons.wikimedia.org/wiki/File:Glass_of_Fresh_Orange_Juice.jpg
+
+fruit_salad.jpg
+Source: https://commons.wikimedia.org/wiki/File:Fruit_Salad_Or_Fruit_Bowl.jpg
+
+fruit_melon.png
+Source: https://commons.wikimedia.org/wiki/File:Melon.png
+
+fruit_plum.jpg
+Source: https://commons.wikimedia.org/wiki/File:Plum_Fruit.jpg
